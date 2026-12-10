@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "annotation_status": "Agent-authored editorial judgments, manually specified before evaluation; not independent human annotations or factual verification.",
+  "corpus": "knowledge/curated/genesis.json",
+  "separation": "These labels are evaluation-only. Do not tune default weights against them. Corpus overlaps the demonstration corpus, so this is not an independently held-out dataset.",
+  "grade_rubric": {"0":"Tangential detour for the pair", "1":"Plausible exploratory detour", "2":"Directly pertinent inquiry; not proof of a relationship"},
+  "pairs": [
+    {"start":"c:time","end":"c:self","candidates":[
+      {"path":["c:time","q:identity","c:self"],"grade":2,"reason":"Identity through change directly frames the pair."},
+      {"path":["c:time","q:identity","c:life","q:desire","c:self"],"grade":1,"reason":"Biology and desire add a plausible but indirect route."},
+      {"path":["c:time","q:time","q:existence","q:soul","c:self"],"grade":0,"reason":"Broad existential detour lacks a specific time/self rationale."}]},
+    {"start":"c:computation","end":"c:consciousness","candidates":[
+      {"path":["c:computation","q:machines","c:consciousness"],"grade":2,"reason":"Machine experience explicitly connects the topics."},
+      {"path":["c:computation","q:beyond-biology","c:consciousness"],"grade":2,"reason":"Nonbiological consciousness directly invites computational comparison."},
+      {"path":["c:computation","q:computation","c:information","q:meaning","c:consciousness"],"grade":1,"reason":"Information and meaning provide a longer conceptual route."}]},
+    {"start":"c:information","end":"c:matter","candidates":[
+      {"path":["c:information","q:information","c:matter"],"grade":2,"reason":"Physicality of information explicitly frames the pair."},
+      {"path":["c:information","q:meaning","c:knowledge","q:observation","c:matter"],"grade":1,"reason":"Knowledge and observation offer a defensible detour."},
+      {"path":["c:information","q:meaning","c:consciousness","q:observation","c:matter"],"grade":1,"reason":"Experience and observation offer a different indirect inquiry."}]},
+    {"start":"c:belief","end":"c:knowledge","candidates":[
+      {"path":["c:belief","q:belief","c:knowledge"],"grade":2,"reason":"Faith and reason directly frame the intended comparison."},
+      {"path":["c:belief","q:soul","q:belief","c:knowledge"],"grade":1,"reason":"Soul introduces a particular tradition-dependent topic."},
+      {"path":["c:belief","q:soul","q:existence","q:reality","c:knowledge"],"grade":0,"reason":"Long metaphysical detour weakens relevance to the specified pair."}]},
+    {"start":"c:infinity","end":"c:computation","candidates":[
+      {"path":["c:infinity","q:limits","c:computation"],"grade":2,"reason":"Computational limits explicitly invite the comparison."},
+      {"path":["c:infinity","q:infinity","c:mathematics","q:limits","c:computation"],"grade":1,"reason":"Mathematical context is useful but indirect."},
+      {"path":["c:infinity","q:mathematics","c:mathematics","q:limits","c:computation"],"grade":1,"reason":"Ontology of mathematics adds an optional conceptual detour."}]},
+    {"start":"c:life","end":"c:emergence","candidates":[
+      {"path":["c:life","q:emergence","c:emergence"],"grade":2,"reason":"Parts and wholes directly frame emergence in living systems."},
+      {"path":["c:life","q:life","c:matter","q:emergence","c:emergence"],"grade":1,"reason":"Nonliving matter provides a relevant longer comparison."}]}
+  ]
+}

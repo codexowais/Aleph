@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Graph } from "./Graph";
+import { DiscoveryPanel, type Mode } from "./DiscoveryPanel";
 import { api, label } from "./types";
 import type { NodeRecord, EdgeRecord, SourceRecord, GraphData } from "./types";
 import "./style.css";
@@ -98,6 +99,7 @@ function App() {
     [discoveries, setDiscoveries] = useState<
       { node: NodeRecord; score: number; signals: Record<string, number> }[]
     >([]);
+  const [mode, setMode] = useState<Mode>("explore");
   const generation = useRef(0);
   useEffect(() => {
     const shortcut = (event: KeyboardEvent) => {
@@ -173,6 +175,7 @@ function App() {
     };
   }, [query]);
   async function explore(n: NodeRecord, append = true) {
+    setMode("explore");
     const version = ++generation.current;
     setBusy(true);
     setError("");
@@ -350,7 +353,7 @@ function App() {
                   </button>
                 ))
               ) : (
-                <p>No local matches. Try a concept such as time.</p>
+                <div className="search-miss"><p>No local matches for “{query}”.</p><button onClick={() => { setArticle(query.trim()); setImportOpen(true); setQuery(""); }}>Acquire this concept from Wikipedia ↗</button><small>One article · bounded requests · cache-only option available</small></div>
               )}
             </div>
           )}
@@ -362,6 +365,10 @@ function App() {
           Add a reading <span>＋</span>
         </button>
       </header>
+      <nav className="mode-nav" aria-label="Exploration modes">
+        {(["explore","connect","bridge","serendipity"] as Mode[]).map(item => <button key={item} aria-pressed={mode===item} onClick={() => { generation.current++; setBusy(false); setMode(item); if(item!=="explore")setExpanded(true); }}>{item[0].toUpperCase()+item.slice(1)}</button>)}
+        <span>FOLLOW A QUESTION. FIND A CONNECTION.</span>
+      </nav>
       <div className="workspace">
         <main className={expanded ? "explorer expanded" : "explorer"}>
           <div className="canvas-top">
@@ -427,6 +434,8 @@ function App() {
         </main>
         {expanded && current && (
           <aside className="inspector">
+            {mode !== "explore" ? <DiscoveryPanel mode={mode} current={current} exclude={data.nodes.map(n=>n.id)} onShowPath={graph=>{setData(graph);setEdge(null);setFilter("all");setResetKey(k=>k+1);}}/> : <>
+
             <div className="panel-index">
               <span>{edge ? "CONNECTION NOTE" : "READING ROOM"}</span>
               <span>{edge ? "↔" : "¶"}</span>
@@ -512,7 +521,7 @@ function App() {
                 <button
                   className="text-button"
                   disabled={busy}
-                  onClick={() => void discover()}
+                  onClick={() => setMode("serendipity")}
                 >
                   Find a distant connection ↗
                 </button>
@@ -537,6 +546,7 @@ function App() {
                 )}
               </>
             )}
+          </>}
           </aside>
         )}
       </div>

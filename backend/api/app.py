@@ -10,6 +10,8 @@ from backend.models import Bundle, Provenance, RelationType
 from backend.storage.store import Store
 from backend.graph.engine import GraphEngine
 from backend.discovery.ranking import rank_connections
+from backend.discovery.engine import DiscoveryEngine, RankingConfig
+import json
 from backend.ingestion.client import (
     WikimediaClient,
     BudgetExceeded,
@@ -58,6 +60,39 @@ def create_app(db_path=None):
 
     def graph():
         return GraphEngine(store().export_bundle())
+
+    def discovery():
+        try:
+            path=os.getenv('ALEPH_DISCOVERY_CONFIG')
+            config=RankingConfig.model_validate(json.loads(Path(path).read_text(encoding='utf-8'))) if path else RankingConfig()
+            return DiscoveryEngine(store().export_bundle(),config)
+        except (ValueError,OSError) as error:
+            raise HTTPException(422,f'Discovery configuration or graph limit: {error}') from error
+
+    def discoveries(recommendations):
+        return {'recommendations':recommendations,'notice':'Algorithmic navigation candidates, not probabilities of factual correctness. Search is bounded; alternative paths may be truncated.'}
+
+    @app.get('/api/discovery/connect')
+    def discovery_connect(start:str,end:str,k:int=Query(3,ge=1,le=10)):
+        require(start,{'question','concept','claim'});require(end,{'question','concept','claim'})
+        return discoveries(discovery().connect(start,end,k))
+
+    @app.get('/api/discovery/bridge')
+    def discovery_bridge(origin:str,limit:int=Query(5,ge=1,le=20)):
+        require(origin,{'question','concept','claim'})
+        return discoveries(discovery().bridges(origin,limit))
+
+    @app.get('/api/discovery/serendipity')
+    def discovery_serendipity(origin:str,limit:int=Query(5,ge=1,le=20),radius:int=Query(1,ge=1,le=3),exclude:str=Query('',max_length=20000)):
+        require(origin,{'question','concept','claim'})
+        excluded=set(filter(None,exclude.split(',')))
+        if len(excluded)>100:raise HTTPException(422,'At most 100 excluded nodes are supported')
+        return discoveries(discovery().serendipity(origin,limit,radius,excluded))
+
+    @app.get('/api/discovery/analysis')
+    def discovery_analysis(origin:str):
+        require(origin,{'question','concept','claim'})
+        return discovery().analysis(origin)
 
     def require(record_id, kinds):
         record = store().get(record_id)
