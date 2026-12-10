@@ -1,0 +1,2525 @@
+{
+  "protocol": "aleph/0.1",
+  "records": [
+    {
+      "id": "src:sep:nothingness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Nothingness",
+      "url": "https://plato.stanford.edu/entries/nothingness/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:computational-mind",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "The Computational Theory of Mind",
+      "url": "https://plato.stanford.edu/entries/computational-mind/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:dualism",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Dualism",
+      "url": "https://plato.stanford.edu/entries/dualism/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:freewill",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Free Will",
+      "url": "https://plato.stanford.edu/entries/freewill/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Time",
+      "url": "https://plato.stanford.edu/entries/time/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "src:sep:philosophy-mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "source",
+      "title": "Philosophy of Mathematics",
+      "url": "https://plato.stanford.edu/entries/philosophy-mathematics/",
+      "license": "Copyright Stanford Encyclopedia of Philosophy; link and bibliographic metadata only",
+      "attribution": "Stanford Encyclopedia of Philosophy; consult linked author and citation information",
+      "retrieved_at": "2026-12-09T00:00:00Z",
+      "revision_id": null,
+      "revision_url": null,
+      "history_url": null,
+      "extract": "",
+      "metadata": {
+        "role": "background reading, not blanket evidence for editorial relationships",
+        "checked_on": "2026-12-09"
+      }
+    },
+    {
+      "id": "c:existence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Theology"
+      ],
+      "sources": [
+        "src:sep:nothingness"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Existence",
+      "summary": "What it means for something to be.",
+      "wikidata_id": null,
+      "article_title": "Existence"
+    },
+    {
+      "id": "c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Neuroscience",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Consciousness",
+      "summary": "The topic of subjective experience and awareness.",
+      "wikidata_id": null,
+      "article_title": "Consciousness"
+    },
+    {
+      "id": "c:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Mathematics"
+      ],
+      "sources": [
+        "src:sep:computational-mind"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Computation",
+      "summary": "The study of processes that transform information according to rules.",
+      "wikidata_id": null,
+      "article_title": "Computation"
+    },
+    {
+      "id": "c:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:nothingness"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Reality",
+      "summary": "An inquiry into what exists and how it is represented.",
+      "wikidata_id": null,
+      "article_title": "Reality"
+    },
+    {
+      "id": "c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Physics"
+      ],
+      "sources": [],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Matter",
+      "summary": "A starting concept for investigating the physical world.",
+      "wikidata_id": null,
+      "article_title": "Matter"
+    },
+    {
+      "id": "c:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Physics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:time"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Time",
+      "summary": "Order, duration and change as subjects of inquiry.",
+      "wikidata_id": null,
+      "article_title": "Time"
+    },
+    {
+      "id": "c:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Mathematics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:philosophy-mathematics"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Infinity",
+      "summary": "Unboundedness and infinite structures.",
+      "wikidata_id": null,
+      "article_title": "Infinity"
+    },
+    {
+      "id": "c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Personal identity",
+      "summary": "Questions of continuity and identity of persons.",
+      "wikidata_id": null,
+      "article_title": "Personal identity"
+    },
+    {
+      "id": "c:soul",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Theology",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:dualism"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Soul",
+      "summary": "A concept with differing meanings across religious and philosophical traditions.",
+      "wikidata_id": null,
+      "article_title": "Soul"
+    },
+    {
+      "id": "c:desire",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Psychology",
+        "Biology"
+      ],
+      "sources": [],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Desire",
+      "summary": "Motivation, wanting and their interpretation.",
+      "wikidata_id": null,
+      "article_title": "Desire"
+    },
+    {
+      "id": "c:agency",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:freewill"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Free will",
+      "summary": "Control, choice and responsibility as contested concepts.",
+      "wikidata_id": null,
+      "article_title": "Free will"
+    },
+    {
+      "id": "c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy"
+      ],
+      "sources": [],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Knowledge",
+      "summary": "The study of knowledge, justification and their limits.",
+      "wikidata_id": null,
+      "article_title": "Epistemology"
+    },
+    {
+      "id": "c:mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Mathematics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:philosophy-mathematics"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Mathematics",
+      "summary": "Inquiry into mathematical structures and the status of mathematical objects.",
+      "wikidata_id": null,
+      "article_title": "Mathematics"
+    },
+    {
+      "id": "c:information",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:computational-mind"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Information",
+      "summary": "A term whose formal and ordinary senses must be distinguished.",
+      "wikidata_id": null,
+      "article_title": "Information"
+    },
+    {
+      "id": "c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Philosophy"
+      ],
+      "sources": [],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Life",
+      "summary": "The subject of questions about living systems and their boundaries.",
+      "wikidata_id": null,
+      "article_title": "Life"
+    },
+    {
+      "id": "c:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:freewill"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Causation",
+      "summary": "Questions about dependence, explanation and cause.",
+      "wikidata_id": null,
+      "article_title": "Causality"
+    },
+    {
+      "id": "c:emergence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Physics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Emergence",
+      "summary": "A family of ideas about relations between parts and wholes.",
+      "wikidata_id": null,
+      "article_title": "Emergence"
+    },
+    {
+      "id": "c:belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Theology",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:dualism"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Religious belief",
+      "summary": "Belief situated within particular traditions; no universal religious position is assumed.",
+      "wikidata_id": null,
+      "article_title": "Religious belief"
+    },
+    {
+      "id": "c:entropy",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Physics",
+        "Mathematics"
+      ],
+      "sources": [
+        "src:sep:time"
+      ],
+      "concepts": [],
+      "epistemic_status": "definition",
+      "kind": "concept",
+      "title": "Entropy",
+      "summary": "A concept used in thermodynamics and information theory, with distinct definitions.",
+      "wikidata_id": null,
+      "article_title": "Entropy"
+    },
+    {
+      "id": "q:existence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics",
+        "Theology"
+      ],
+      "sources": [
+        "src:sep:freewill",
+        "src:sep:nothingness"
+      ],
+      "concepts": [
+        "c:existence",
+        "c:causation",
+        "c:reality"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Why does anything exist at all?"
+    },
+    {
+      "id": "r:existence:c:existence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "c:existence",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of existence. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:existence:c:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "c:causation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of causation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:existence:c:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "c:reality",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of reality. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Neuroscience",
+        "Philosophy",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:consciousness",
+        "c:self"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is consciousness?"
+    },
+    {
+      "id": "r:consciousness:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:consciousness",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:consciousness:c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:consciousness",
+      "target": "c:self",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of personal identity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:beyond-biology",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Computer science",
+        "Mathematics",
+        "Neuroscience",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:computational-mind",
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:consciousness",
+        "c:life",
+        "c:computation"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Can consciousness exist outside biology?"
+    },
+    {
+      "id": "r:beyond-biology:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:beyond-biology",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:beyond-biology:c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:beyond-biology",
+      "target": "c:life",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of life. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:beyond-biology:c:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:beyond-biology",
+      "target": "c:computation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of computation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:nothingness"
+      ],
+      "concepts": [
+        "c:reality",
+        "c:knowledge"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is reality?"
+    },
+    {
+      "id": "r:reality:c:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:reality",
+      "target": "c:reality",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of reality. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:reality:c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:reality",
+      "target": "c:knowledge",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of knowledge. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:nothingness"
+      ],
+      "concepts": [
+        "c:matter",
+        "c:reality"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is matter?"
+    },
+    {
+      "id": "r:matter:c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:matter",
+      "target": "c:matter",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of matter. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:matter:c:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:matter",
+      "target": "c:reality",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of reality. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:freewill",
+        "src:sep:time"
+      ],
+      "concepts": [
+        "c:time",
+        "c:causation"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is time?"
+    },
+    {
+      "id": "r:time:c:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:time",
+      "target": "c:time",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of time. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:time:c:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:time",
+      "target": "c:causation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of causation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Mathematics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:philosophy-mathematics"
+      ],
+      "concepts": [
+        "c:infinity",
+        "c:mathematics"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is infinity?"
+    },
+    {
+      "id": "r:infinity:c:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:infinity",
+      "target": "c:infinity",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of infinity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:infinity:c:mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:infinity",
+      "target": "c:mathematics",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of mathematics. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Neuroscience",
+        "Philosophy",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:self",
+        "c:consciousness"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What constitutes the self?"
+    },
+    {
+      "id": "r:self:c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:self",
+      "target": "c:self",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of personal identity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:self:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:self",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:soul",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Psychology",
+        "Theology"
+      ],
+      "sources": [
+        "src:sep:consciousness",
+        "src:sep:dualism"
+      ],
+      "concepts": [
+        "c:soul",
+        "c:belief",
+        "c:self"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is the soul?"
+    },
+    {
+      "id": "r:soul:c:soul",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:soul",
+      "target": "c:soul",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of soul. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:soul:c:belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:soul",
+      "target": "c:belief",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of religious belief. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:soul:c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:soul",
+      "target": "c:self",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of personal identity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Mathematics",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:computational-mind"
+      ],
+      "concepts": [
+        "c:computation",
+        "c:information"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What is computation?"
+    },
+    {
+      "id": "r:computation:c:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:computation",
+      "target": "c:computation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of computation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:computation:c:information",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:computation",
+      "target": "c:information",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of information. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:machines",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Mathematics",
+        "Neuroscience",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:computational-mind",
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:computation",
+        "c:consciousness"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Can machines experience?"
+    },
+    {
+      "id": "r:machines:c:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:machines",
+      "target": "c:computation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of computation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:machines:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:machines",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:desire",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Philosophy",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:desire",
+        "c:life",
+        "c:self"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Why do humans experience desire?"
+    },
+    {
+      "id": "r:desire:c:desire",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:desire",
+      "target": "c:desire",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of desire. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:desire:c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:desire",
+      "target": "c:life",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of life. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:desire:c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:desire",
+      "target": "c:self",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of personal identity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:free-will",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:freewill"
+      ],
+      "concepts": [
+        "c:agency",
+        "c:causation"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Do humans possess free will?"
+    },
+    {
+      "id": "r:free-will:c:agency",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:free-will",
+      "target": "c:agency",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of free will. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:free-will:c:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:free-will",
+      "target": "c:causation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of causation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:nothingness"
+      ],
+      "concepts": [
+        "c:knowledge",
+        "c:reality"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What can we truly know?"
+    },
+    {
+      "id": "r:knowledge:c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:knowledge",
+      "target": "c:knowledge",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of knowledge. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:knowledge:c:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:knowledge",
+      "target": "c:reality",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of reality. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Mathematics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:philosophy-mathematics"
+      ],
+      "concepts": [
+        "c:mathematics",
+        "c:infinity"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Is mathematics invented or discovered?"
+    },
+    {
+      "id": "r:mathematics:c:mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:mathematics",
+      "target": "c:mathematics",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of mathematics. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:mathematics:c:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:mathematics",
+      "target": "c:infinity",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of infinity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:information",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:computational-mind"
+      ],
+      "concepts": [
+        "c:information",
+        "c:matter"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Is information physical?"
+    },
+    {
+      "id": "r:information:c:information",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:information",
+      "target": "c:information",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of information. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:information:c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:information",
+      "target": "c:matter",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of matter. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [],
+      "concepts": [
+        "c:life",
+        "c:matter"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What distinguishes living from nonliving systems?"
+    },
+    {
+      "id": "r:life:c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:life",
+      "target": "c:life",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of life. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:life:c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:life",
+      "target": "c:matter",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of matter. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:emergence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:emergence",
+        "c:life",
+        "c:matter"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "How can wholes differ from their parts?"
+    },
+    {
+      "id": "r:emergence:c:emergence",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:emergence",
+      "target": "c:emergence",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of emergence. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:emergence:c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:emergence",
+      "target": "c:life",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of life. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:emergence:c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:emergence",
+      "target": "c:matter",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of matter. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:freewill",
+        "src:sep:time"
+      ],
+      "concepts": [
+        "c:causation",
+        "c:time"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "What does it mean for one thing to cause another?"
+    },
+    {
+      "id": "r:causation:c:causation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:causation",
+      "target": "c:causation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of causation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:causation:c:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:causation",
+      "target": "c:time",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of time. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:arrow",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Mathematics",
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:time"
+      ],
+      "concepts": [
+        "c:time",
+        "c:entropy"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Why does time seem to have a direction?"
+    },
+    {
+      "id": "r:arrow:c:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:arrow",
+      "target": "c:time",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of time. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:arrow:c:entropy",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:arrow",
+      "target": "c:entropy",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of entropy. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:limits",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Mathematics",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:computational-mind",
+        "src:sep:philosophy-mathematics"
+      ],
+      "concepts": [
+        "c:computation",
+        "c:infinity",
+        "c:mathematics"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Are there limits to what can be computed?"
+    },
+    {
+      "id": "r:limits:c:computation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:limits",
+      "target": "c:computation",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of computation. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:limits:c:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:limits",
+      "target": "c:infinity",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of infinity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:limits:c:mathematics",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:limits",
+      "target": "c:mathematics",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of mathematics. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:identity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Biology",
+        "Philosophy",
+        "Physics",
+        "Psychology"
+      ],
+      "sources": [
+        "src:sep:consciousness",
+        "src:sep:time"
+      ],
+      "concepts": [
+        "c:self",
+        "c:time",
+        "c:life"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "How do we remain ourselves through change?"
+    },
+    {
+      "id": "r:identity:c:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:identity",
+      "target": "c:self",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of personal identity. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:identity:c:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:identity",
+      "target": "c:time",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of time. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:identity:c:life",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:identity",
+      "target": "c:life",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of life. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Philosophy",
+        "Psychology",
+        "Theology"
+      ],
+      "sources": [
+        "src:sep:dualism"
+      ],
+      "concepts": [
+        "c:belief",
+        "c:knowledge"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "How do faith and reason relate?"
+    },
+    {
+      "id": "r:belief:c:belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:belief",
+      "target": "c:belief",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of religious belief. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:belief:c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:belief",
+      "target": "c:knowledge",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of knowledge. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:meaning",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Neuroscience",
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:computational-mind",
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:information",
+        "c:consciousness",
+        "c:knowledge"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "Can meaning be reduced to information?"
+    },
+    {
+      "id": "r:meaning:c:information",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:meaning",
+      "target": "c:information",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of information. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:meaning:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:meaning",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:meaning:c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:meaning",
+      "target": "c:knowledge",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of knowledge. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "q:observation",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Neuroscience",
+        "Philosophy",
+        "Physics"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:knowledge",
+        "c:matter",
+        "c:consciousness"
+      ],
+      "epistemic_status": "open_question",
+      "kind": "question",
+      "text": "How does observation shape what we can know?"
+    },
+    {
+      "id": "r:observation:c:knowledge",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:observation",
+      "target": "c:knowledge",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of knowledge. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:observation:c:matter",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:observation",
+      "target": "c:matter",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of matter. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:observation:c:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:observation",
+      "target": "c:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Editorial reading route: this question invites investigation of consciousness. This connection has not undergone independent review.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:existence:reality",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "q:reality",
+      "type": "RELATED_TO",
+      "justification": "Asking why anything exists invites a prior inquiry into what counts as real.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:existence:time",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "q:time",
+      "type": "RELATED_TO",
+      "justification": "An explanation of existence may raise questions about beginnings and temporal explanation.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:existence:soul",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "q:soul",
+      "type": "RELATED_TO",
+      "justification": "Some traditions approach existence through spiritual accounts; this route invites comparison without endorsing them.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:existence:infinity",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "q:infinity",
+      "type": "RELATED_TO",
+      "justification": "Questions about a first explanation invite comparison with infinite regresses.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:existence:consciousness",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:existence",
+      "target": "q:consciousness",
+      "type": "RELATED_TO",
+      "justification": "Move from the existence of a world to the existence of an experienced world; this is a proposed exploratory route.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:consciousness:machines",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:consciousness",
+      "target": "q:machines",
+      "type": "RELATED_TO",
+      "justification": "Whether machines could experience depends on how experience is understood.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:consciousness:beyond-biology",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:consciousness",
+      "target": "q:beyond-biology",
+      "type": "RELATED_TO",
+      "justification": "Both questions concern the possible scope of experience.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:consciousness:self",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:consciousness",
+      "target": "q:self",
+      "type": "RELATED_TO",
+      "justification": "Experience and personal identity offer intersecting questions without being identical.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:soul:belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:soul",
+      "target": "q:belief",
+      "type": "RELATED_TO",
+      "justification": "The meaning of soul varies with traditions and their approaches to faith and reason.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:time:arrow",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:time",
+      "target": "q:arrow",
+      "type": "RELATED_TO",
+      "justification": "The direction of time is a more specific question within inquiry into time.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "r:bridge:computation:limits",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "q:computation",
+      "target": "q:limits",
+      "type": "RELATED_TO",
+      "justification": "The limits of computation are a narrower inquiry into computation.",
+      "evidence": [],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "claim:dualism",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Theology",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:dualism"
+      ],
+      "concepts": [
+        "c:soul"
+      ],
+      "epistemic_status": "philosophical_argument",
+      "kind": "claim",
+      "text": "Mind-body dualism treats the mental and physical as fundamentally different kinds."
+    },
+    {
+      "id": "r:claim:dualism",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "c:soul",
+      "target": "claim:dualism",
+      "type": "RELATED_TO",
+      "justification": "Editorially selected position or observation for comparison; consult the source and epistemic category.",
+      "evidence": [
+        "src:sep:dualism"
+      ],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "claim:soul-belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Theology",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:dualism"
+      ],
+      "concepts": [
+        "c:soul"
+      ],
+      "epistemic_status": "religious_belief",
+      "kind": "claim",
+      "text": "Some religious traditions hold that a soul can survive bodily death; this is a tradition-dependent belief, not an established empirical result."
+    },
+    {
+      "id": "r:claim:soul-belief",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "c:soul",
+      "target": "claim:soul-belief",
+      "type": "RELATED_TO",
+      "justification": "Editorially selected position or observation for comparison; consult the source and epistemic category.",
+      "evidence": [
+        "src:sep:dualism"
+      ],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "claim:computational",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Computer science",
+        "Mathematics"
+      ],
+      "sources": [
+        "src:sep:computational-mind"
+      ],
+      "concepts": [
+        "c:computation"
+      ],
+      "epistemic_status": "hypothesis",
+      "kind": "claim",
+      "text": "The computational theory of mind proposes that at least some mental processes are computational."
+    },
+    {
+      "id": "r:claim:computational",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "c:computation",
+      "target": "claim:computational",
+      "type": "RELATED_TO",
+      "justification": "Editorially selected position or observation for comparison; consult the source and epistemic category.",
+      "evidence": [
+        "src:sep:computational-mind"
+      ],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    },
+    {
+      "id": "claim:states",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "disciplines": [
+        "Neuroscience",
+        "Philosophy"
+      ],
+      "sources": [
+        "src:sep:consciousness"
+      ],
+      "concepts": [
+        "c:consciousness"
+      ],
+      "epistemic_status": "empirical",
+      "kind": "claim",
+      "text": "Ordinary waking and sleeping involve different states of consciousness."
+    },
+    {
+      "id": "r:claim:states",
+      "version": "0.1",
+      "created_at": "2026-12-09T00:00:00Z",
+      "updated_at": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "kind": "relationship",
+      "source": "c:consciousness",
+      "target": "claim:states",
+      "type": "RELATED_TO",
+      "justification": "Editorially selected position or observation for comparison; consult the source and epistemic category.",
+      "evidence": [
+        "src:sep:consciousness"
+      ],
+      "provenance": "editorial",
+      "review_status": "unreviewed",
+      "reviewer": null,
+      "reviewed_at": null,
+      "metadata": {}
+    }
+  ]
+}

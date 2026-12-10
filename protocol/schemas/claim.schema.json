@@ -1,0 +1,85 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "maxLength": 300,
+      "minLength": 1,
+      "title": "Id",
+      "type": "string"
+    },
+    "version": {
+      "const": "0.1",
+      "default": "0.1",
+      "title": "Version",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "revision": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "disciplines": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Disciplines",
+      "type": "array"
+    },
+    "sources": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "concepts": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Concepts",
+      "type": "array"
+    },
+    "epistemic_status": {
+      "enum": [
+        "open_question",
+        "empirical",
+        "philosophical_argument",
+        "religious_belief",
+        "hypothesis",
+        "definition"
+      ],
+      "title": "Epistemic Status",
+      "type": "string"
+    },
+    "kind": {
+      "const": "claim",
+      "default": "claim",
+      "title": "Kind",
+      "type": "string"
+    },
+    "text": {
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "epistemic_status",
+    "text"
+  ],
+  "title": "Claim",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
